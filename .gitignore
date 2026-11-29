@@ -1,0 +1,16 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+node_modules/
+dist/
+target/
+.tooling/
+.env
+.env.*
+!.env.example
+coverage/
+playwright-report/
+test-results/
+test_snapshots/
+*.log
+.DS_Store
+upstream/
+artifacts/

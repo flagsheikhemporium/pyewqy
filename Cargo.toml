@@ -5,7 +5,7 @@ resolver = "2"
 exclude = ["upstream/soroswap/contracts/pair", "upstream/soroswap/contracts/factory", "upstream/soroswap/contracts/router", "upstream/soroswap/contracts/token"]
 
 [workspace.dependencies]
-soroban-sdk = "=29.0.1"
+soroban-sdk = "=30.1.0"
 
 [profile.release]
 opt-level = "z"
